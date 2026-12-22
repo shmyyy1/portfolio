@@ -205,9 +205,15 @@ footer { padding-bottom: 26px; color: var(--muted); font-size: .8rem; }
   .industry-project + .industry-project { padding-top: 24px; border-top: 1px solid var(--line); }
   .industry-project .project-body { display: flex; flex-direction: column; margin-top: 12px; }
   .industry-project .project-partners {
-    order: 1; grid-template-columns: 76px 84px minmax(0, 1fr); min-height: 34px; margin-block: 10px 0;
+    order: 1; display: flex; justify-content: center; align-items: center; gap: 24px; min-height: 34px; margin-block: 10px 0;
   }
-  .industry-project .project-partners img:not(.country-flag) { justify-self: start; max-height: 34px; }
+  .industry-project .project-partners img { flex: none; width: auto; max-width: none; }
+  .industry-project .north-oil, .industry-project .bilfinger { height: 34px; }
+  .industry-project .mcdermott { height: 23px; margin-inline: -6px; }
+  .industry-project .bilfinger { margin-inline: -4px; }
+  .industry-project .adnoc { height: 20px; }
+  .industry-project .aramco { height: 24px; }
+  .industry-project .hyundai { height: 16px; }
   .industry-project .source { order: 2; margin-top: 6px; }
   .theory-grid { gap: 32px; }
   .lab-figure img { height: auto; max-height: 200px; }
