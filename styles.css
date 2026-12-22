@@ -197,8 +197,18 @@ footer { padding-bottom: 26px; color: var(--muted); font-size: .8rem; }
   .hero h1 { align-self: center; }
   .hero-statement { font-size: 1rem; }
   .chapter, .about, .contact { padding-block: 26px; }
+  #automation-title { font-size: 1.7rem; }
+  .industry-grid { row-gap: 24px; }
+  .industry-project h3 { font-size: 1.25rem; }
+  .industry-project .project-description { font-size: .92rem; }
   .industry-project { display: block; }
-  .project-partners { margin-top: 10px; }
+  .industry-project + .industry-project { padding-top: 24px; border-top: 1px solid var(--line); }
+  .industry-project .project-body { display: flex; flex-direction: column; margin-top: 12px; }
+  .industry-project .project-partners {
+    order: 1; grid-template-columns: 76px 84px minmax(0, 1fr); min-height: 34px; margin-block: 10px 0;
+  }
+  .industry-project .project-partners img { justify-self: start; max-height: 34px; }
+  .industry-project .source { order: 2; margin-top: 6px; }
   .theory-grid { gap: 32px; }
   .lab-figure img { height: auto; max-height: 200px; }
 }
