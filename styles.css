@@ -56,8 +56,8 @@ figcaption { color: var(--muted); margin-top: 8px; font-size: .8rem; line-height
   display: grid; align-items: center; grid-template-columns: minmax(0, 98px) minmax(0, 110px) minmax(max-content, 1fr);
   gap: 14px; min-height: 52px; margin-block: 9px;
 }
-.project-partners span { justify-self: end; color: var(--muted); font-size: .8rem; white-space: nowrap; }
 .project-partners img { justify-self: center; object-fit: contain; max-width: 100%; max-height: 52px; }
+.project-partners .country-flag { justify-self: end; width: auto; height: 16px; }
 .north-oil { width: 56px; }
 .mcdermott { width: 108px; }
 .adnoc { width: 104px; }
@@ -207,7 +207,7 @@ footer { padding-bottom: 26px; color: var(--muted); font-size: .8rem; }
   .industry-project .project-partners {
     order: 1; grid-template-columns: 76px 84px minmax(0, 1fr); min-height: 34px; margin-block: 10px 0;
   }
-  .industry-project .project-partners img { justify-self: start; max-height: 34px; }
+  .industry-project .project-partners img:not(.country-flag) { justify-self: start; max-height: 34px; }
   .industry-project .source { order: 2; margin-top: 6px; }
   .theory-grid { gap: 32px; }
   .lab-figure img { height: auto; max-height: 200px; }
