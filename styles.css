@@ -88,7 +88,8 @@ figcaption { color: var(--muted); margin-top: 8px; font-size: .8rem; line-height
 .research-copy h3 { font-size: 1.45rem; }
 .project-summary { grid-column: 1 / -1; max-width: 70ch; }
 .research-figure { align-self: center; }
-#ge .research-copy { align-self: center; }
+#l2o .research-figure { width: min(100%, 360px); justify-self: center; }
+#l2o .research-copy, #ge .research-copy { align-self: center; }
 .ge-figures { display: grid; gap: 22px; width: min(100%, 425px); place-self: center; container-type: inline-size; }
 .ge-figures figcaption { text-align: center; text-wrap: balance; }
 .control-key {
